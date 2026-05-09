@@ -1,0 +1,38 @@
+C:\Users\IT-D\Desktop\WordDocCompose\bin\Debug\net8.0\WordDocCompose.exe
+C:\Users\IT-D\Desktop\WordDocCompose\bin\Debug\net8.0\WordDocCompose.deps.json
+C:\Users\IT-D\Desktop\WordDocCompose\bin\Debug\net8.0\WordDocCompose.runtimeconfig.json
+C:\Users\IT-D\Desktop\WordDocCompose\bin\Debug\net8.0\WordDocCompose.dll
+C:\Users\IT-D\Desktop\WordDocCompose\bin\Debug\net8.0\WordDocCompose.pdb
+C:\Users\IT-D\Desktop\WordDocCompose\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+C:\Users\IT-D\Desktop\WordDocCompose\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+C:\Users\IT-D\Desktop\WordDocCompose\bin\Debug\net8.0\System.IO.Packaging.dll
+C:\Users\IT-D\Desktop\WordDocCompose\obj\Debug\net8.0\WordDocCompose.csproj.AssemblyReference.cache
+C:\Users\IT-D\Desktop\WordDocCompose\obj\Debug\net8.0\WordDocCompose.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IT-D\Desktop\WordDocCompose\obj\Debug\net8.0\WordDocCompose.AssemblyInfoInputs.cache
+C:\Users\IT-D\Desktop\WordDocCompose\obj\Debug\net8.0\WordDocCompose.AssemblyInfo.cs
+C:\Users\IT-D\Desktop\WordDocCompose\obj\Debug\net8.0\WordDocCompose.csproj.CoreCompileInputs.cache
+C:\Users\IT-D\Desktop\WordDocCompose\obj\Debug\net8.0\WordDocC.109032F1.Up2Date
+C:\Users\IT-D\Desktop\WordDocCompose\obj\Debug\net8.0\WordDocCompose.dll
+C:\Users\IT-D\Desktop\WordDocCompose\obj\Debug\net8.0\refint\WordDocCompose.dll
+C:\Users\IT-D\Desktop\WordDocCompose\obj\Debug\net8.0\WordDocCompose.pdb
+C:\Users\IT-D\Desktop\WordDocCompose\obj\Debug\net8.0\WordDocCompose.genruntimeconfig.cache
+C:\Users\IT-D\Desktop\WordDocCompose\obj\Debug\net8.0\ref\WordDocCompose.dll
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\bin\Debug\net8.0\WordDocCompose.exe
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\bin\Debug\net8.0\WordDocCompose.deps.json
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\bin\Debug\net8.0\WordDocCompose.runtimeconfig.json
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\bin\Debug\net8.0\WordDocCompose.dll
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\bin\Debug\net8.0\WordDocCompose.pdb
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\bin\Debug\net8.0\System.IO.Packaging.dll
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\obj\Debug\net8.0\WordDocCompose.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\obj\Debug\net8.0\WordDocCompose.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\obj\Debug\net8.0\WordDocCompose.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\obj\Debug\net8.0\WordDocCompose.AssemblyInfo.cs
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\obj\Debug\net8.0\WordDocCompose.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\obj\Debug\net8.0\WordDocC.109032F1.Up2Date
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\obj\Debug\net8.0\WordDocCompose.dll
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\obj\Debug\net8.0\refint\WordDocCompose.dll
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\obj\Debug\net8.0\WordDocCompose.pdb
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\obj\Debug\net8.0\WordDocCompose.genruntimeconfig.cache
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\obj\Debug\net8.0\ref\WordDocCompose.dll
