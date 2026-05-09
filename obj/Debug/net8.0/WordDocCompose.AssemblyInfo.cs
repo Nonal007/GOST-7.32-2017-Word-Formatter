@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WordDocCompose")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7b36bbc82d31e856552ff11cd61619d3892a2710")]
 [assembly: System.Reflection.AssemblyProductAttribute("WordDocCompose")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WordDocCompose")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

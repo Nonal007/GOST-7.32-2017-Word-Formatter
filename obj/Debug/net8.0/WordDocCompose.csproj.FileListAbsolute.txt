@@ -36,3 +36,4 @@ C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\obj\Debug\net8.0\ref
 C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\obj\Debug\net8.0\WordDocCompose.pdb
 C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\obj\Debug\net8.0\WordDocCompose.genruntimeconfig.cache
 C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\obj\Debug\net8.0\ref\WordDocCompose.dll
+C:\Users\Admin\source\repos\GOST 7.32‑2017 Word Formatter\obj\Debug\net8.0\WordDocCompose.sourcelink.json
